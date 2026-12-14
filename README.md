@@ -1,21 +1,13 @@
+[**◈ C1CAD4**](https://github.com/c1cad4)　/　`FIELD`　/　`DESIGN`
+
 # CybRobot
 
-Интеграция роботов, адаптеры оборудования, симуляция и безопасное управление.
+**Test a device command in simulation before connecting hardware.**
 
-## Статус
+**Proposal** · Model each request with a device ID, deadline and expected state. Keep simulated feedback clearly marked.
 
-Архитектурный проект: реализация этого компонента ещё не создана.
-Название и описание определяют направление, но не подтверждают готовую возможность.
+**First test** · Disconnect a simulated irrigation controller. A timed-out request must never appear as a confirmed state change.
 
-## Место в системе
+---
 
-[Границы подсистем](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md)
-поясняют связь с существующими модулями. Рабочая вертикаль агентов и памяти
-находится в [CybCore](https://github.com/c1cad4/CybCore).
-
-## Критерии следующей реализации
-
-- Явный контракт входных данных, результатов и ошибок.
-- Сквозной сценарий с существующим интегратором вместо отдельного несвязанного demo.
-- Тесты отказов, соответствующие назначению компонента.
-- Реальные измерения или отчётливо обозначенная симуляция.
+Design only · [Component map](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md) · [License](LICENSE)
